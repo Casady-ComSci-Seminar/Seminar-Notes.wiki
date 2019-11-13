@@ -5,6 +5,7 @@
 * Vectors are automatically deallocated.
 * Vectors can be returned from a function.
 * Vectors can be copied or assigned directly.
+* Vectors can get the size using a built in function.
 
 Example(initialization):
 ```c++
@@ -17,9 +18,11 @@ Example(initialization):
 * Arrays only hold a finite value that is declared during initialization.
 * Arrays take up a very small amount of space in your memory because they do not grow dynamically like vectors. However, this does add restrictions to how you use the array.
 * Arrays are built in to C++ so there is no need to include them, this is unlike vectors.
-* Arrays need to be deallocated explicitly.   
+* Arrays need to be deallocated explicitly.
+* Arrays are passed into functions as pointers.   
 * Arrays cannot be returned unless dynamically allocated from a function.
 * Arrays cannot be copied or assigned directly.
+* No size function. Have to do it yourself.
 
 Example Code:
 ```c++
