@@ -8,4 +8,4 @@ C++ seamlessly integrates Polymorphism in a way that functions identical to Java
 Inheritance is also fairly easy to utilize, as one can just include the desired files in the cpp with the code as well as incorporate them through the compiler as one needs them.
 
 # **Encapsulation:**
-Defining objects in C++ works almost exactly the same way it does in Java, making Encapsulation a fairly easy concept to understand for the Java veteran. (E.g. int i = 0;)
+Depending on what objects one creates in C++, encapsulation can either be similar, or completely different from Java. Some simple objects remain the same (e.g. int i = 0;), while in other cases the user must rely on pointers to assist them in keeping track of data, with the utilization of the * to pull out the new object. (Node* = thisPointer = headPtr);
