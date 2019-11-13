@@ -21,11 +21,12 @@ Example(initialization):
 * Arrays cannot be returned unless dynamically allocated from a function.
 * Arrays cannot be copied or assigned directly.
 
-Example(initialization):
+Example Code:
+```c++
    int array[5] = {0}; // makes the array full of zero
    int array[5] = {2,3,5,7,11}; // array with numbers in it (mind💥)
 ![](https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg)
-
+```
 Citations(this is proper Heath Style Citation):
 Image Address: https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg
 Helped From: https://www.geeksforgeeks.org/advantages-of-vector-over-array-in-c/
