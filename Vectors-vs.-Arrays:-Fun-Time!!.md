@@ -7,8 +7,12 @@
 * Vectors can be copied or assigned directly.
 
 Example(initialization):
-   "std::vector<int> vector"
-
+```c++
+   std::vector<int> vector;
+   vector.push_back(6); //pushes it onto the end
+   cout<<vector[0]<<endl; //gets the first thing
+   vector.pop_back(); //pops the thing on the end off
+```
 **Arrays (Not as cool as vectors): Used in Using Arrays Assignment**
 * Arrays only hold a finite value that is declared during initialization.
 * Arrays take up a very small amount of space in your memory because they do not grow dynamically like vectors. However, this does add restrictions to how you use the array.
@@ -18,8 +22,8 @@ Example(initialization):
 * Arrays cannot be copied or assigned directly.
 
 Example(initialization):
-   "int array[5] = {0}"
-
+   int array[5] = {0}; // makes the array full of zero
+   int array[5] = {2,3,5,7,11}; // array with numbers in it (mind💥)
 ![](https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg)
 
 Citations(this is proper Heath Style Citation):
