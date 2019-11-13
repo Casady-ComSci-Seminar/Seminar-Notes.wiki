@@ -1,4 +1,4 @@
-Vectors (Not the orange fella from Despicable Me): Used in Random Numbers Assignment
+**Vectors (Not the orange fella from Despicable Me): Used in Random Numbers Assignment**
 * Vectors hold as many things as you want. They grow dynamically with what you add to them.
 * Sad Part: They take up a lot of your memory 😢 
 * Vectors are a template class so it is necessary to use "#include <vector>"
@@ -9,7 +9,7 @@ Vectors (Not the orange fella from Despicable Me): Used in Random Numbers Assign
 Example(initialization):
    std::vector<int> vector
 
-Arrays (Not as cool as vectors): Used in Using Arrays Assignment
+**Arrays (Not as cool as vectors): Used in Using Arrays Assignment
 * Arrays only hold a finite value that is declared during initialization.
 * Arrays take up a very small amount of space in your memory because they do not grow dynamically like vectors. However, this does add restrictions to how you use the array.
 * Arrays are built in to C++ so there is no need to include them, this is unlike vectors.
