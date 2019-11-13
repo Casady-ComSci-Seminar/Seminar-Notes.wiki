@@ -7,7 +7,7 @@
 * Vectors can be copied or assigned directly.
 
 Example(initialization):
-   std::vector<int> vector
+   "std::vector<int> vector"
 
 **Arrays (Not as cool as vectors): Used in Using Arrays Assignment**
 * Arrays only hold a finite value that is declared during initialization.
@@ -18,7 +18,7 @@ Example(initialization):
 * Arrays cannot be copied or assigned directly.
 
 Example(initialization):
-   int array[5] = {0}
+   "int array[5] = {0}"
 
 ![](https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg)
 
