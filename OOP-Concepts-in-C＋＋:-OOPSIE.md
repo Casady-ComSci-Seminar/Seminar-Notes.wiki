@@ -6,7 +6,8 @@ Abstraction in C++ is actually much easier to use due to the header files essent
 # **Polymorphism:**
 Polymorphism allows the user to write different code in different methods with the same name.
 
-The lack of rigid definitions of methods in header files can easily allow for polymorphism to occur, though having different call methods present in both the header and the .cpp files is essential, so polymorphism has not seen much usage in our class thus far.
+The lack of rigid definitions of methods in header files can easily allow for polymorphism to occur, though having different call methods present in both the header and the .cpp files is essential, so polymorphism has not seen much usage in our class thus far. (e.g. `public int DataScanner::add(int newValue)` vs `public int DataScanner::add(int newValue, int index)`)
+
 
 # **Inheritance:**
 Inheritance generally allows the user to take methods from "parent classes" to incorporate into their new classes without needing to type the same code more than once. This also allows the user to take only some of the methods from a class without adding the clutter of all of them, and allows the usage of the methods without having to repurpose them into the current class.
