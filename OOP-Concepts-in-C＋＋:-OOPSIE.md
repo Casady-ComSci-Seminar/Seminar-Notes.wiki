@@ -1,11 +1,17 @@
 # **Abstraction:**
-Abstraction in C++ takes a similar form to the Abstraction in Java, though notably it's actually easier to utilize because most C++ files require a header file that contains method stubs anyway. Thus those same method stubs can be utilized in multiple files. This will be addressed further in the Inheritance section due to their similarities in the C++ framework.
+Abstraction creates a separate set of method stubs without code that can be used in multiple classes, yet altered internally to fit the needs of the class.
+
+Abstraction in C++ is actually much easier to use due to the header files essentially being a form of abstract class, and the #include command allowing for seamless integration of multiple files within one.
 
 # **Polymorphism:**
-C++ seamlessly integrates Polymorphism in a way that functions identical to Java, with the only caveat for not accepting separate definitions being that their calls must be different in regards to input variables, lest the user simply wishes to rename one of the methods.
+Polymorphism allows the user to write different code in different methods with the same name.
+
+The lack of rigid definitions of methods in header files can easily allow for polymorphism to occur, though having different call methods present in both the header and the .cpp files is essential, so polymorphism has not seen much usage in our class thus far.
 
 # **Inheritance:**
-Inheritance generally allows the user to take methods from "parent classes" to incorporate into their new classes without needing to type the same code more than once. This also allows the user to take only some of the methods from a class without adding the clutter of all of them, and allows the usage of the methods without any additional typing.
+Inheritance generally allows the user to take methods from "parent classes" to incorporate into their new classes without needing to type the same code more than once. This also allows the user to take only some of the methods from a class without adding the clutter of all of them, and allows the usage of the methods without having to repurpose them into the current class.
+
+C++ utilizes inheritance in the same way with zero difference from Java.
 
 
 # **Encapsulation:**
