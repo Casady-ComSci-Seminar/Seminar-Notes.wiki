@@ -8,3 +8,5 @@ Pointers:
 * An array name acts like a pointer constant. The value of this pointer constant is the address of the first element. For example, if we have an array named peolpe then peolpe and &peolpe[0] can be used interchangeably.
 
 [Quiz Over Pointers For Fun](https://www.geeksforgeeks.org/c-language-2-gq/pointers-gq/.)
+
+Quiz and Helpful Info From: https://www.geeksforgeeks.org/pointers-in-c-and-c-set-1-introduction-arithmetic-and-array/
