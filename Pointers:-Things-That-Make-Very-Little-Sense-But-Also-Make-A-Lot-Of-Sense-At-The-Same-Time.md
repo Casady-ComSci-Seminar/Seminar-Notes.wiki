@@ -10,3 +10,5 @@ Pointers:
 [Quiz Over Pointers For Fun](https://www.geeksforgeeks.org/c-language-2-gq/pointers-gq/.)
 
 Quiz and Helpful Info From: https://www.geeksforgeeks.org/pointers-in-c-and-c-set-1-introduction-arithmetic-and-array/
+
+(You wont actually die if you don't put a * before a pointer)
