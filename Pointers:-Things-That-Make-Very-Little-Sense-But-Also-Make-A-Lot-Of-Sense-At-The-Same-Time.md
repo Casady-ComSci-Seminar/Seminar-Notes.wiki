@@ -26,9 +26,10 @@ int main() {
 }
 ```
 
-```
 
-```int main() { 
+
+```
+int main() { 
     // A normal integer variable 
     int l = 10; 
     int *ptr = &l; 
@@ -45,6 +46,7 @@ int main() {
   
     return 0; 
 } 
+```
 * NOTE: You cant add pointers because adding memory addresses makes no sense you fool.
 * However, a pointer may be: incremented ( ++ ), decremented ( — ), an integer may be added to a pointer (+ or +=), or an integer may be subtracted from a pointer ( – or -= ). 
 ```
