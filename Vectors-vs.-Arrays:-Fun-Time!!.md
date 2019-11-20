@@ -32,7 +32,7 @@ Example Code:
 
 ![](https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg)
 
-Citations(this is proper Heath Style Citation):
+Citations(this is proper Heath Style Citation):  
 Image Address: https://cdn.educba.com/academy/wp-content/uploads/2018/09/C-Vector-vs-Array.jpg
 
 Helped From: https://www.geeksforgeeks.org/advantages-of-vector-over-array-in-c/
