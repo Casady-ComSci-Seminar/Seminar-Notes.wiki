@@ -19,4 +19,4 @@ Why??????:
 * We learned how to manipulate pointers and understand the concepts behind them better than we previously did.
 * We learned how to traverse through a linked list without just indexing like we would do in a normal list.
 * We learned that sometimes the deconstructor actually has to do something(clear the list).
-* I learned that sometimes fixing stuff with a minus 1 or 2 doesn't really do anything but making trying to fix code way more confusing.
+* I learned that sometimes fixing stuff with a minus 1 or 2 doesn't really do anything but make trying to fix code way more confusing.
